@@ -1,0 +1,19 @@
+
+{
+  "name": "HealthGuard AI",
+  "short_name": "HealthGuard",
+  "description": "Track your health and get AI-powered health risk predictions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#073f38",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
